@@ -1,0 +1,14 @@
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/bin/Debug/net8.0/Week8FunctionsWithReturn
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/bin/Debug/net8.0/Week8FunctionsWithReturn.deps.json
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/bin/Debug/net8.0/Week8FunctionsWithReturn.runtimeconfig.json
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/bin/Debug/net8.0/Week8FunctionsWithReturn.dll
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/bin/Debug/net8.0/Week8FunctionsWithReturn.pdb
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.AssemblyInfoInputs.cache
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.AssemblyInfo.cs
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.csproj.CoreCompileInputs.cache
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.dll
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/refint/Week8FunctionsWithReturn.dll
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.pdb
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/Week8FunctionsWithReturn.genruntimeconfig.cache
+/Users/arnold/RiderProjects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/obj/Debug/net8.0/ref/Week8FunctionsWithReturn.dll
